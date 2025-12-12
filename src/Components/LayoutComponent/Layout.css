@@ -1,0 +1,12 @@
+
+.layout-container {
+  display: flex;
+}
+
+.content-area {
+  flex: 1;
+}
+
+.page-content {
+  padding: 20px;
+}

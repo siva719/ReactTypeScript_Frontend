@@ -1,0 +1,31 @@
+.sidebar {
+  width: 220px;
+  background-color: #1e1e2f;
+  color: white;
+  height: 100vh;
+  padding: 20px;
+}
+
+.sidebar-title {
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar-menu li {
+  margin-bottom: 15px;
+}
+
+.sidebar-link {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.sidebar-link:hover {
+  color: #00d4ff;
+}
